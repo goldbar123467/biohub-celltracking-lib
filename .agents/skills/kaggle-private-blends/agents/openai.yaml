@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle private ensemble review"
+  short_description: "Audit aligned predictions and honest incremental gains"
+  default_prompt: "Use $kaggle-private-blends to audit the next blend against the original control and current incumbent using private evidence."

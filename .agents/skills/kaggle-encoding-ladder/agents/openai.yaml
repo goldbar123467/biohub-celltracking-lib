@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle encoding experiments"
+  short_description: "Separate value structure, support and target evidence"
+  default_prompt: "Use $kaggle-encoding-ladder to design a leakage-tested feature ladder for a high-cardinality field."

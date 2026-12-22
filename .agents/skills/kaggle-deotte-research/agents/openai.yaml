@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle method research"
+  short_description: "Trace a Deotte idea to a testable private comparison"
+  default_prompt: "Use $kaggle-deotte-research to trace one idea to its source, check existing experiments and design a private test."

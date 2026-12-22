@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle context residuals"
+  short_description: "Test unusual values and class-dependent relationships"
+  default_prompt: "Use $kaggle-context-residuals to design a fold-local conditional surprise experiment with a matched control."

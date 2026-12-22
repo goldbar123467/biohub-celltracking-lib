@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kaggle row likelihood"
+  short_description: "Test class-conditional row models and field order effects"
+  default_prompt: "Use $kaggle-conditional-rows to compare a target-first likelihood model with a matched discriminative control."
